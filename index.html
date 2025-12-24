@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Pro - نظام التدريب</title>
+    <style>
+        :root { --main-color: #d4ff00; --bg-color: #121212; --card-bg: #1e1e1e; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg-color); color: white; text-align: center; margin: 0; padding: 20px; }
+        h1 { color: var(--main-color); text-transform: uppercase; letter-spacing: 2px; }
+        .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1200px; margin: 40px auto; }
+        .exercise-card { background: var(--card-bg); border-radius: 20px; overflow: hidden; border: 1px solid #333; transition: 0.3s; position: relative; }
+        .exercise-card:hover { border-color: var(--main-color); transform: translateY(-10px); }
+        .exercise-card img { width: 100%; height: 220px; object-fit: cover; }
+        .info { padding: 15px; }
+        .info h3 { margin: 10px 0; font-size: 1.4rem; color: var(--main-color); }
+        .stats { display: flex; justify-content: space-around; background: #252525; padding: 10px; border-radius: 10px; margin-top: 10px; }
+        .stats div { font-weight: bold; }
+        .stats span { display: block; font-size: 0.8rem; color: #888; }
+        .tag { position: absolute; top: 10px; right: 10px; background: var(--main-color); color: black; padding: 5px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>برنامج الكاليثينيكس الاحترافي</h1>
+    <p>القوة ليست فقط في العضلات، بل في الاستمرار</p>
+
+    <div class="container">
+        <div class="exercise-card">
+            <span class="tag">ظهر</span>
+            <img src="https://i.ibb.co/gbqWmf1k/Screenshot-20251224-065449-Chrome.png" alt="Pull Up">
+            <div class="info">
+                <h3>Pull Up</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>8-12<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">بايسبس</span>
+            <img src="https://i.ibb.co/1JdRqkwd/Screenshot-20251224-065514-Chrome.png" alt="Chin Up">
+            <div class="info">
+                <h3>Chin Up</h3>
+                <div class="stats">
+                    <div>3<span>Sets</span></div>
+                    <div>10<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">قوة</span>
+            <img src="https://i.ibb.co/N21JVv65/14011101-Muscle-up-on-vertical-bar-Back-small.jpg" alt="Muscle Up">
+            <div class="info">
+                <h3>Muscle Up</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>5<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">صدر سفلي</span>
+            <img src="https://i.ibb.co/nMDbLWKc/triceps-dip-on-high-parallel-600nw-2586714307.jpg" alt="Dips">
+            <div class="info">
+                <h3>Dips</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>12<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">ترايسبس</span>
+            <img src="https://i.ibb.co/ZRFPSjkV/Screenshot-20251224-065909-Chrome.png" alt="Dips on Bar">
+            <div class="info">
+                <h3>Straight Bar Dips</h3>
+                <div class="stats">
+                    <div>3<span>Sets</span></div>
+                    <div>10<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">أكتاف</span>
+            <img src="https://i.ibb.co/CpKpZ9xj/Screenshot-20251224-065648-Chrome.png" alt="Shoulder Press">
+            <div class="info">
+                <h3>Shoulder Press</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>10<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">ثبات</span>
+            <img src="https://i.ibb.co/HLv6wGJr/Screenshot-20251224-070003-Chrome.png" alt="Back Lever">
+            <div class="info">
+                <h3>Back Lever</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>15s<span>Hold</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">ثبات</span>
+            <img src="https://i.ibb.co/TMS0Fd6X/front-lever.jpg" alt="Front Lever">
+            <div class="info">
+                <h3>Front Lever</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>10s<span>Hold</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">توازن</span>
+            <img src="https://i.ibb.co/qYVfjqxD/Screenshot-20251224-071437-Chrome.png" alt="Handstand">
+            <div class="info">
+                <h3>Handstand</h3>
+                <div class="stats">
+                    <div>5<span>Sets</span></div>
+                    <div>20s<span>Hold</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exercise-card">
+            <span class="tag">صدر</span>
+            <img src="https://i.ibb.co/6R2S7V78/1000326656.jpg" alt="Bench Press">
+            <div class="info">
+                <h3>Bench Press</h3>
+                <div class="stats">
+                    <div>4<span>Sets</span></div>
+                    <div>8-10<span>Reps</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
